@@ -11,9 +11,7 @@ export const adapter: ProductAdapter = (raw: ProductRaw): UiProduct | null => {
   const categoryLabel: Record<string, string> = {
     DS: 'Satellitare',
     DT: 'Terrestre',
-    DTC: 'Terrestre via cavo',
-    DTS: 'Terrestre e Satellitare',
-    DTSC: 'Terrestre, Satellitare e via cavo',
+    DTS: 'Terrestre e Satellitare'
   }
 
   return {
